@@ -4,7 +4,7 @@ A4 boyutunda kelime kartları oluşturmak için özelleştirilebilir satır ve s
 
 ## Örnek Çıktı
 
-![4x5 Grid Örneği](cikti_ornekleri/4x5.jpg)
+<img src="cikti_ornekleri/4x5.jpg" alt="4x5 Grid Örneği" width="500">
 
 *4 sütun x 5 satır grid örneği - 20 kelime kartı*
 
@@ -55,7 +55,6 @@ python sayfa-bolucu.py
 
 - **3x3 grid**: `rows = 3`, `cols = 3` → 9 kelime kartı (büyük kartlar)
 - **4x5 grid**: `rows = 5`, `cols = 4` → 20 kelime kartı (orta boy)
-- **5x7 grid**: `rows = 7`, `cols = 5` → 35 kelime kartı (standart)
 - **6x8 grid**: `rows = 8`, `cols = 6` → 48 kelime kartı (küçük kartlar)
 
 ## Lisans
